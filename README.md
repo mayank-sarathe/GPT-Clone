@@ -135,9 +135,9 @@ This project helped me gain hands-on experience with:
 
 ## Author
 
-**Sagar Dabhi**
+**Mayank Sarathe**
 
-- GitHub: https://github.com/SagarDabhi816
-- LinkedIn: https://www.linkedin.com/in/sagar-dabhi-131a1626a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- GitHub: https://github.com/mayank-sarathe
+- LinkedIn: https://www.linkedin.com/in/mayank-sarathe/
 
 ---
